@@ -64,7 +64,7 @@ OSM administrative boundaries + Canal lines → Population data from CSV → Spa
 - `R/fetch.R` - OSM data acquisition (clear_cache, setup_uk_bbox, fetch_uk_canals, fetch_uk_cities, get_city_admin_polygons)
 - `R/metrics.R` - Computation and orchestration (calculate_canal_metrics, calculate_canal_segment_metrics, rank_uk_cities_by_canals)
 - `R/plot.R` - Visualisation (plot_city_canals_map, plot_all_city_polygons, leaflet_city_canals, plot_canal_ranking)
-- `inst/extdata/uk_metropolitan_districts.csv` - Population data for UK administrative areas (151 areas including metropolitan districts, unitary authorities, metropolitan counties, and traditional counties)
+- `inst/extdata/uk_metropolitan_districts.csv` - Population data for UK administrative areas (~150 areas including metropolitan districts, unitary authorities, metropolitan counties, and traditional counties — count drifts, check `wc -l` for the current one)
 - `analysis/step_by_step_analysis.R` - Script for debugging pipeline execution step-by-step
 - `analysis/canal-search.R` - Load cached intermediate data and explore results
 - `analysis/profile_pipeline.R` - Profile each pipeline step to find bottlenecks
